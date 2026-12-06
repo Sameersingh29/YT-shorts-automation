@@ -4489,8 +4489,10 @@
       ],
       "hook": "The lack of defensiveness in a person",
       "summary": "An anecdote about a brilliant seducer who stayed completely calm during an angry confrontation, proving that lacking defensiveness is incredibly seductive.",
-      "status": "pending",
-      "created_at": "2026-12-04T13:24:50.149595+00:00"
+      "status": "uploaded",
+      "created_at": "2026-12-04T13:24:50.149595+00:00",
+      "youtube_video_id": "Rqh4YNaRvOo",
+      "uploaded_at": "2026-12-06T21:25:37.611858+00:00"
     },
     {
       "clip_id": "1EF84A4u_04_b9c6ad",
@@ -4773,5 +4775,5 @@
       "created_at": "2026-12-04T13:25:24.436167+00:00"
     }
   ],
-  "last_updated": "2026-12-05T21:24:32.721110+00:00"
+  "last_updated": "2026-12-06T21:25:37.611901+00:00"
 }
