@@ -4615,8 +4615,10 @@
       ],
       "hook": "People are secretly drawn to what is dark",
       "summary": "People pretend to value virtue, but they are secretly drawn to the dark, transgressive side of human nature.",
-      "status": "pending",
-      "created_at": "2026-12-04T13:25:04.349782+00:00"
+      "status": "uploaded",
+      "created_at": "2026-12-04T13:25:04.349782+00:00",
+      "youtube_video_id": "0-G5gE0yiJQ",
+      "uploaded_at": "2026-12-10T04:25:48.845774+00:00"
     },
     {
       "clip_id": "1EF84A4u_07_1b88d2",
@@ -5179,5 +5181,5 @@
       "created_at": "2026-12-07T06:57:14.163963+00:00"
     }
   ],
-  "last_updated": "2026-12-09T00:14:32.659635+00:00"
+  "last_updated": "2026-12-10T04:25:48.845837+00:00"
 }
