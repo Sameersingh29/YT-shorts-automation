@@ -4657,8 +4657,10 @@
       ],
       "hook": "Always say less than necessary.",
       "summary": "Robert Greene explains why talking too much makes you look weak and how mastering silence demonstrates true personal control.",
-      "status": "pending",
-      "created_at": "2026-12-04T13:25:09.127994+00:00"
+      "status": "uploaded",
+      "created_at": "2026-12-04T13:25:09.127994+00:00",
+      "youtube_video_id": "fbSKvRbdI-w",
+      "uploaded_at": "2026-12-11T06:44:01.239936+00:00"
     },
     {
       "clip_id": "1EF84A4u_08_e739ee",
@@ -5181,5 +5183,5 @@
       "created_at": "2026-12-07T06:57:14.163963+00:00"
     }
   ],
-  "last_updated": "2026-12-10T04:25:48.845837+00:00"
+  "last_updated": "2026-12-11T06:44:01.240001+00:00"
 }
