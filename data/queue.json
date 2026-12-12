@@ -4699,8 +4699,10 @@
       ],
       "hook": "Why are we attracted to villains?",
       "summary": "Robert Greene reveals why humans are secretly drawn to dark characters and villains because it reflects repressed parts of our childhood nature.",
-      "status": "pending",
-      "created_at": "2026-12-04T13:25:14.787424+00:00"
+      "status": "uploaded",
+      "created_at": "2026-12-04T13:25:14.787424+00:00",
+      "youtube_video_id": "XMGKR6-HQMw",
+      "uploaded_at": "2026-12-12T06:41:09.127661+00:00"
     },
     {
       "clip_id": "1EF84A4u_09_8ae748",
@@ -5183,5 +5185,5 @@
       "created_at": "2026-12-07T06:57:14.163963+00:00"
     }
   ],
-  "last_updated": "2026-12-11T06:44:01.240001+00:00"
+  "last_updated": "2026-12-12T06:41:09.127714+00:00"
 }
