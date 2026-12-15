@@ -4825,8 +4825,10 @@
       ],
       "hook": "Six years straight, where I didn't miss",
       "summary": "Michael Phelps explains his extreme preparation routine of training every single day for six years without missing a single day.",
-      "status": "pending",
-      "created_at": "2026-12-07T06:56:34.670609+00:00"
+      "status": "uploaded",
+      "created_at": "2026-12-07T06:56:34.670609+00:00",
+      "youtube_video_id": "sONs9BjiTXo",
+      "uploaded_at": "2026-12-15T10:56:48.444437+00:00"
     },
     {
       "clip_id": "11-OVRRS_02_4bcc03",
@@ -5589,5 +5591,5 @@
       "created_at": "2026-12-13T12:19:59.207287+00:00"
     }
   ],
-  "last_updated": "2026-12-14T04:30:46.104784+00:00"
+  "last_updated": "2026-12-15T10:56:48.444493+00:00"
 }
