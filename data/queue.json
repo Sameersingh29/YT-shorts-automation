@@ -4867,8 +4867,10 @@
       ],
       "hook": "Saving a life is a thousand",
       "summary": "Michael Phelps reflects on how his mental health advocacy and saving lives is far more important than winning Olympic gold medals.",
-      "status": "pending",
-      "created_at": "2026-12-07T06:56:39.184727+00:00"
+      "status": "uploaded",
+      "created_at": "2026-12-07T06:56:39.184727+00:00",
+      "youtube_video_id": "MUZTS8II9hw",
+      "uploaded_at": "2026-12-16T06:43:51.319305+00:00"
     },
     {
       "clip_id": "11-OVRRS_03_890f78",
@@ -5591,5 +5593,5 @@
       "created_at": "2026-12-13T12:19:59.207287+00:00"
     }
   ],
-  "last_updated": "2026-12-15T10:56:48.444493+00:00"
+  "last_updated": "2026-12-16T06:43:51.319370+00:00"
 }
