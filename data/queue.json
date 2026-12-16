@@ -4909,8 +4909,10 @@
       ],
       "hook": "I was told by my teacher",
       "summary": "A teacher doubted him in middle school, but instead of breaking him, he used it as ultimate motivation to prove her wrong.",
-      "status": "pending",
-      "created_at": "2026-12-07T06:56:43.678112+00:00"
+      "status": "uploaded",
+      "created_at": "2026-12-07T06:56:43.678112+00:00",
+      "youtube_video_id": "k_TNNCl55Xs",
+      "uploaded_at": "2026-12-16T21:53:14.525084+00:00"
     },
     {
       "clip_id": "11-OVRRS_04_195e09",
@@ -5993,5 +5995,5 @@
       "created_at": "2026-12-16T11:29:52.865020+00:00"
     }
   ],
-  "last_updated": "2026-12-16T11:29:52.865083+00:00"
+  "last_updated": "2026-12-16T21:53:14.525137+00:00"
 }
