@@ -4993,8 +4993,10 @@
       ],
       "hook": "Preparation is everything if you're not prepared",
       "summary": "An Olympic champion explains that his dominance was not rocket science, but simply the result of unmatched preparation and outworking everyone on the planet.",
-      "status": "pending",
-      "created_at": "2026-12-07T06:56:52.647058+00:00"
+      "status": "uploaded",
+      "created_at": "2026-12-07T06:56:52.647058+00:00",
+      "youtube_video_id": "Cy_oi8zCfM4",
+      "uploaded_at": "2026-12-18T18:15:46.940660+00:00"
     },
     {
       "clip_id": "11-OVRRS_06_c31ed2",
@@ -5997,5 +5999,5 @@
       "created_at": "2026-12-16T11:29:52.865020+00:00"
     }
   ],
-  "last_updated": "2026-12-17T18:33:51.893020+00:00"
+  "last_updated": "2026-12-18T18:15:46.940703+00:00"
 }
