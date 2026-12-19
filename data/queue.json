@@ -5035,8 +5035,10 @@
       ],
       "hook": "I spent 20 plus years of my life",
       "summary": "The legend recalls thinking his future coach was an absolute lunatic before eventually spending over two decades working with him.",
-      "status": "pending",
-      "created_at": "2026-12-07T06:56:56.976850+00:00"
+      "status": "uploaded",
+      "created_at": "2026-12-07T06:56:56.976850+00:00",
+      "youtube_video_id": "IGUP2dQGfeU",
+      "uploaded_at": "2026-12-19T17:46:23.740984+00:00"
     },
     {
       "clip_id": "11-OVRRS_07_bcc9f0",
@@ -6319,5 +6321,5 @@
       "created_at": "2026-12-19T04:23:47.961782+00:00"
     }
   ],
-  "last_updated": "2026-12-19T04:23:47.961859+00:00"
+  "last_updated": "2026-12-19T17:46:23.741038+00:00"
 }
