@@ -5077,8 +5077,10 @@
       ],
       "hook": "Did I agree with what he was doing?",
       "summary": "The speaker explains how getting kicked out of swimming practices taught him the vital importance of small technical points.",
-      "status": "pending",
-      "created_at": "2026-12-07T06:57:01.245702+00:00"
+      "status": "uploaded",
+      "created_at": "2026-12-07T06:57:01.245702+00:00",
+      "youtube_video_id": "wu0H3ypl3GE",
+      "uploaded_at": "2026-12-20T17:53:39.945296+00:00"
     },
     {
       "clip_id": "11-OVRRS_08_fc349d",
@@ -6321,5 +6323,5 @@
       "created_at": "2026-12-19T04:23:47.961782+00:00"
     }
   ],
-  "last_updated": "2026-12-19T17:46:23.741038+00:00"
+  "last_updated": "2026-12-20T17:53:39.945342+00:00"
 }
