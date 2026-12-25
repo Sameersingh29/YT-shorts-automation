@@ -5287,8 +5287,10 @@
       ],
       "hook": "I was so embarrassed to be seen",
       "summary": "The speaker shares a heartbreaking and raw story of hiding in school toilets to eat his lunch because he didn't speak the language.",
-      "status": "pending",
-      "created_at": "2026-12-13T12:19:22.795538+00:00"
+      "status": "uploaded",
+      "created_at": "2026-12-13T12:19:22.795538+00:00",
+      "youtube_video_id": "f_LZu_P_6Fs",
+      "uploaded_at": "2026-12-25T19:24:26.677439+00:00"
     },
     {
       "clip_id": "15Nuc3V6_03_c23a0d",
@@ -6731,5 +6733,5 @@
       "created_at": "2026-12-22T06:05:03.003695+00:00"
     }
   ],
-  "last_updated": "2026-12-24T19:37:54.056373+00:00"
+  "last_updated": "2026-12-25T19:24:26.677489+00:00"
 }
