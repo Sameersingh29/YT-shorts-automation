@@ -5455,8 +5455,10 @@
       ],
       "hook": "The golden rule in communication is",
       "summary": "A powerful communication lesson on eliminating annoying subconscious habits and sounds that distract people from your core message.",
-      "status": "pending",
-      "created_at": "2026-12-13T12:19:40.840166+00:00"
+      "status": "uploaded",
+      "created_at": "2026-12-13T12:19:40.840166+00:00",
+      "youtube_video_id": "BpYMDH1EP0U",
+      "uploaded_at": "2026-12-29T20:55:00.373302+00:00"
     },
     {
       "clip_id": "15Nuc3V6_07_f782d3",
@@ -6739,5 +6741,5 @@
       "created_at": "2026-12-22T06:05:03.003695+00:00"
     }
   ],
-  "last_updated": "2026-12-28T23:28:04.367341+00:00"
+  "last_updated": "2026-12-29T20:55:00.373347+00:00"
 }
