@@ -5539,8 +5539,10 @@
       ],
       "hook": "She said, oh my god, you're amazing.",
       "summary": "The speaker shares a vulnerable childhood story about learning magic tricks just to get attention from a girl he had a crush on.",
-      "status": "pending",
-      "created_at": "2026-12-13T12:19:50.078269+00:00"
+      "status": "uploaded",
+      "created_at": "2026-12-13T12:19:50.078269+00:00",
+      "youtube_video_id": "jpJmYwTga-M",
+      "uploaded_at": "2026-12-31T20:38:25.487487+00:00"
     },
     {
       "clip_id": "15Nuc3V6_09_49f198",
@@ -6743,5 +6745,5 @@
       "created_at": "2026-12-22T06:05:03.003695+00:00"
     }
   ],
-  "last_updated": "2026-12-30T20:22:06.929307+00:00"
+  "last_updated": "2026-12-31T20:38:25.487546+00:00"
 }
