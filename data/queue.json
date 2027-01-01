@@ -5581,8 +5581,10 @@
       ],
       "hook": "The lesson that came out of that",
       "summary": "The speaker explains that physical props like guitars or cards cannot be carried everywhere, so true confidence must be rooted in your voice, body language, and communication skills.",
-      "status": "pending",
-      "created_at": "2026-12-13T12:19:54.315731+00:00"
+      "status": "uploaded",
+      "created_at": "2026-12-13T12:19:54.315731+00:00",
+      "youtube_video_id": "NapUorWCSUs",
+      "uploaded_at": "2027-01-01T20:57:59.130154+00:00"
     },
     {
       "clip_id": "15Nuc3V6_10_d7ab67",
@@ -6745,5 +6747,5 @@
       "created_at": "2026-12-22T06:05:03.003695+00:00"
     }
   ],
-  "last_updated": "2026-12-31T20:38:25.487546+00:00"
+  "last_updated": "2027-01-01T20:57:59.130201+00:00"
 }
